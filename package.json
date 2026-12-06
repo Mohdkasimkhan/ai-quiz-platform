@@ -1,0 +1,1 @@
+{"name":"ai-quiz-platform","version":"1.0.0","private":true,"scripts":{"dev":"concurrently \"npm:server\" \"npm:client\"","server":"npm --prefix server run dev","client":"npm --prefix client run dev"},"devDependencies":{"concurrently":"^9.1.2"}}
