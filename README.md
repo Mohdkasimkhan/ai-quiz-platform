@@ -165,3 +165,22 @@ GitHub: https://github.com/Mohdkasimkhan
 ---
 
 If you find this project useful, consider giving the repository a star!
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.webp)
+
+### Login Page
+![Login Page](screenshots/login.webp)
+
+### Signup Page
+![Signup Page](screenshots/signup.webp)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### Quiz History
+![Quiz History](screenshots/history.webp)
+
+### Technology Stack
+![Technology Stack](screenshots/technology.webp)
