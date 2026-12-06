@@ -168,6 +168,54 @@ router.get('/stats/mine', auth, async (req, res, next) => {
   }
 });
 
+
+// Get paginated quiz history for the logged-in user
+router.get('/history', auth, async (req, res, next) => {
+  try {
+    const page = Number(req.query.page || 1);
+    const limit = Number(req.query.limit || 10);
+
+    if (
+      !Number.isInteger(page) ||
+      !Number.isInteger(limit) ||
+      page < 1 ||
+      limit < 1 ||
+      limit > 50
+    ) {
+      return res.status(400).json({
+        message: 'Invalid pagination parameters.',
+      });
+    }
+
+    const skip = (page - 1) * limit;
+
+    const [attempts, totalAttempts] = await Promise.all([
+      Attempt.find({ user: req.user.id })
+        .select('quiz score total percentage timeTakenSeconds createdAt')
+        .populate('quiz', 'title category difficulty')
+        .sort({ createdAt: -1 })
+        .skip(skip)
+        .limit(limit)
+        .lean(),
+
+      Attempt.countDocuments({ user: req.user.id }),
+    ]);
+
+    res.json({
+      attempts,
+      pagination: {
+        currentPage: page,
+        totalPages: Math.ceil(totalAttempts / limit),
+        totalAttempts,
+        limit,
+      },
+    });
+  } catch (error) {
+    next(error);
+  }
+});
+
+
 // Get one quiz
 router.get('/:id', auth, async (req, res, next) => {
   try {
