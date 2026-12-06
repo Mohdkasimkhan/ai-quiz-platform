@@ -167,20 +167,29 @@ GitHub: https://github.com/Mohdkasimkhan
 If you find this project useful, consider giving the repository a star!
 ## Application Screenshots
 
+
+## Application Screenshots
+
 ### Home Page
-![Home Page](screenshots/home.webp)
+![Home Page](screenshots/home.png)
 
 ### Login Page
-![Login Page](screenshots/login.webp)
+![Login Page](screenshots/login.png)
 
 ### Signup Page
-![Signup Page](screenshots/signup.webp)
+![Signup Page](screenshots/signin.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.webp)
+![Dashboard](screenshots/dashbord.png)
 
 ### Quiz History
-![Quiz History](screenshots/history.webp)
+![Quiz History](screenshots/history.ong.png)
 
-### Technology Stack
-![Technology Stack](screenshots/technology.webp)
+### About Page
+![About Page](screenshots/about.png)
+
+### AI Quiz Generation
+![Quiz Generation](screenshots/quiz%20generrartion.png)
+
+### Quiz Result
+![Quiz Result](screenshots/result.png)
